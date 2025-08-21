@@ -1,0 +1,13 @@
+
+:root {
+  --grad-1: #e3f2fd;
+  --grad-2: #fff;
+}
+* { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+.gradient-hero {
+  background: linear-gradient(135deg, var(--grad-1), var(--grad-2));
+}
+.hero-card { border-radius: 1.25rem; }
+.card { border-radius: 1rem; }
+#itemsGrid .card { transition: transform .2s ease, box-shadow .2s ease; }
+#itemsGrid .card:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); }
